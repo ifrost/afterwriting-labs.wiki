@@ -14,6 +14,8 @@ https://draftjs.org/
 
 https://github.com/naver/billboard.js
 
+https://www.google.com/get/noto
+
 Dev:
 https://chromium.googlesource.com/chromium/src/+/lkgr/headless/README.md
 https://wallabyjs.com/
