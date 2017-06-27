@@ -18,6 +18,8 @@ https://www.google.com/get/noto
 
 https://github.com/ethen8181/machine-learning
 
+https://uxplanet.org/information-architecture-effective-techniques-for-designers-3c993956b1e1
+
 Dev:
 https://chromium.googlesource.com/chromium/src/+/lkgr/headless/README.md
 https://wallabyjs.com/
