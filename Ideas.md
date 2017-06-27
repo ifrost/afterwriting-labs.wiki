@@ -16,6 +16,8 @@ https://github.com/naver/billboard.js
 
 https://www.google.com/get/noto
 
+https://github.com/ethen8181/machine-learning
+
 Dev:
 https://chromium.googlesource.com/chromium/src/+/lkgr/headless/README.md
 https://wallabyjs.com/
