@@ -7,6 +7,7 @@ https://unifiedjs.github.io/
 https://recime.io/
 https://www.ibm.com/watson/
 http://esapi.intellexer.com/
+http://smmry.com/api
 
 https://atomiks.github.io/tippyjs/
 
