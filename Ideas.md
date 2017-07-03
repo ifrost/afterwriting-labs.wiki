@@ -6,8 +6,11 @@ https://unifiedjs.github.io/
 
 https://recime.io/
 https://www.ibm.com/watson/
+http://esapi.intellexer.com/
 
 https://atomiks.github.io/tippyjs/
+
+https://www.mailjet.com/pricing_v3#developers
 
 https://docs.slatejs.org/
 https://draftjs.org/
