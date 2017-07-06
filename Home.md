@@ -1,1 +1,1 @@
-[Ideas](Ideas)
+[Links](Links)
